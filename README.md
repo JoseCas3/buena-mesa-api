@@ -153,7 +153,3 @@ routes/api.php                                   # Rutas de la API
 - PostgreSQL
 - Eloquent ORM
 - Laravel Sanctum
-
-## Licencia
-
-Este proyecto está bajo la licencia MIT.
